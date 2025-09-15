@@ -1,0 +1,63 @@
+{
+  "lastTaskId": "2025-000008",
+  "lastModule": "main.py",
+  "lastPerf": 0.0,
+  "openIssues": [
+    "需要创建pytest测试框架",
+    "需要集成代码质量门",
+    "需要更新requirements.txt"
+  ],
+  "projectInfo": {
+    "name": "PDFToolkit Pro",
+    "version": "1.0.0",
+    "language": "Python",
+    "framework": "PySide2",
+    "architecture": "MVC"
+  },
+  "directories": {
+    "src": "src/",
+    "tests": "tests/",
+    "docs": "docs/",
+    "resources": "resources/",
+    "build": "build/",
+    "logs": "logs/",
+    "tmp": "tmp/",
+    "cache": "cache/"
+  },
+  "modules": {
+    "core": {
+      "pdf_processor": "src/core/pdf_processor.py",
+      "status": "migrated"
+    },
+    "gui": {
+      "main_window": "src/gui/main_window.py",
+      "threads": "src/gui/threads.py",
+      "widgets": "src/gui/widgets.py",
+      "status": "migrated"
+    },
+    "utils": {
+      "file_utils": "src/utils/file_utils.py",
+      "config_manager": "src/utils/config_manager.py",
+      "logger": "src/utils/logger.py",
+      "status": "created"
+    }
+  },
+  "dependencies": {
+    "PySide2": ">=5.15.0",
+    "PyMuPDF": ">=1.23.0",
+    "Pillow": ">=9.0.0",
+    "pytesseract": ">=0.3.10",
+    "pytest": ">=7.0.0",
+    "black": ">=22.0.0",
+    "bandit": ">=1.7.0"
+  },
+  "qualityGates": {
+    "syntax": false,
+    "format": false,
+    "tests": false,
+    "security": false,
+    "performance": false
+  },
+  "lastUpdated": "2025-01-15T10:30:00Z",
+  "mcpVersion": "1.0.0"
+}
